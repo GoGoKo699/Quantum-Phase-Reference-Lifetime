@@ -27,7 +27,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     env:
-      CAPTURE_REVISION: '155a1a793ef0cf8f1e7641d3c97d2c150891f55f'
+      CAPTURE_REVISION: '605d7bf8f413eaad1b831561d4ea42b9b9b58422'
       PROOF_PAGE: 'science/ladder.md'
     steps:
       - name: Check out validation helper source
