@@ -215,7 +215,7 @@ Let $`r=\int\sqrt{P_0 P_1}`$ denote the conditional affinity, identifying laws w
 
 For the second inequality, subtract $`\eta(1-r)`$ from the right side. The remainder is $`(\sqrt{\xi}-r\sqrt{\eta})^2+\eta r(1-r)\ge0`$.
 
-For fixed past and label, the right side equals the integral of $`(\sqrt{\eta P_0}-\sqrt{\xi P_1})^2`$ over future records. This compares the two paths at number zero by the single-state argument above. Integrated over the past and label, it gives the contribution with $`q_t=0`$ in the full path squared distance. If $`\xi=0`$, it equals $`\eta`$ regardless of the choice of upper continuation. When the lower number-one alternative has zero mass and the upper number-zero path exists, use that upper continuation as the dummy law for the former. If either lower alternative is impossible, $`\gamma=0`$ and the bound is automatic. Thus all boundary and zero-probability cases give
+For fixed past and label, the right side equals the integral of $`(\sqrt{\eta P_0}-\sqrt{\xi P_1})^2`$ over future records. This compares the two paths at number zero by the single-state argument above. Integrated over the past and label, it gives the contribution with $`q_t=0`$ in the full path squared distance. If $`\xi=0`$, it equals $`\eta`$ regardless of the choice of upper continuation. If either lower alternative is impossible, $`\gamma=0`$ and the bound is automatic. Thus all boundary and zero-probability cases give
 
 ```math
 \int\gamma(1-r)\le2S .

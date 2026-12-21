@@ -4,11 +4,11 @@ The [lifetime theorem](../science/model.md) fixes a resource at **every cut** be
 
 ## The repeated measurement question
 
-[Bartlett, Rudolph, Spekkens and Turner](https://arxiv.org/pdf/quant-ph/0602069), `IV, Eqs. (14)–(27) and Fig. 4, study the same equiprobable signs. They obtain quadratic longevity numerically for the oscillator update they analyze, starting with a bounded-number optimal phase state or a coherent state. Their Eq. (20) is an averaged Lüders evolution with the measured signal discarded. Their oscillator has no hard upper wall during the evolution.
+[Bartlett, Rudolph, Spekkens and Turner](https://arxiv.org/pdf/quant-ph/0602069), Section IV, Eqs. (14)–(27) and Fig. 4, study the same equiprobable signs. They obtain quadratic longevity numerically for the oscillator update they analyze, starting with a bounded-number optimal phase state or a coherent state. Their Eq. (20) is an averaged Lüders evolution with the measured signal discarded. Their oscillator has no hard upper wall during the evolution.
 
 The distinction between an effect and an instrument is decisive. At an interior total charge the two signs in our [ladder receiver](../science/ladder.md) have the same comparison effects as their Eq. (14). At uninformative endpoints we guess fairly. After the comparison, the relative weights of the two possible transfers can still be selected coherently across sectors. Even if a postprocessing can be applied to the joint postmeasurement state, it need not be available on the reference alone after the signal has been discarded. The optimized quartic law concerns these possible updates and their adaptive alternatives. It makes no assertion of quartic scaling for the Lüders update.
 
-[Bartlett, Rudolph and Spekkens](https://arxiv.org/pdf/quant-ph/0610030) review the symmetry and longevity question in ``II and VI. The [reading bridge](../learning/ANCHOR_BRIDGE.md) connects the conventions.
+[Bartlett, Rudolph and Spekkens](https://arxiv.org/pdf/quant-ph/0610030) review the symmetry and longevity question in Sections II and VI. The [reading bridge](../learning/ANCHOR_BRIDGE.md) connects the conventions.
 
 ## Same signs, different success event
 

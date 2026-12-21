@@ -22,7 +22,7 @@ Before signal $`t+1`$ arrives the receiver announces $`g_t\in\{+1,-1\}`$. It mus
 \end{aligned}
 ```
 
-These are equivalent. The probability includes the true signs and all receiver outcomes. It is unconditional at each fixed position. A rare, badly damaged branch may perform poorly. One cannot spend a fixed fraction of positions guessing at random and average them into the score. We impose no requirement to return the token.
+These are equivalent. The probability includes the true signs and all receiver outcomes. It is unconditional at each fixed position. A rare, badly damaged branch may perform poorly. The receiver cannot designate even one fixed position for a completely random guess and then average over positions. We impose no requirement to return the token.
 
 ## Physical operations and memory
 
