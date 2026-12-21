@@ -18,7 +18,7 @@ Before signal $`t+1`$ arrives the receiver announces $`g_t\in\{+1,-1\}`$. It mus
 ```math
 \begin{aligned}
 \Pr(g_t\ne s_t)&\le\varepsilon,\\
-\mathbb E[s_tg_t]&\ge b=1-2\varepsilon .
+\mathbb E[s_t g_t]&\ge b=1-2\varepsilon .
 \end{aligned}
 ```
 

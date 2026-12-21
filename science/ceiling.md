@@ -76,7 +76,7 @@ Let $`\mathcal A_r f`$ denote the uniform average of node values $`f_I`$ at dept
 
 ## 3. Turn sign accuracy into a lower bound on a gap
 
-Write $`U_i=g_iY_i`$, using the Pauli $`Y`$ on the idler. For a node define
+Write $`U_i=g_i Y_i`$, using the Pauli $`Y`$ on the idler. For a node define
 
 ```math
 B_I=\frac{1}{m}\left(
@@ -92,7 +92,7 @@ Using $`[Q_i,Y_i]=\mathrm{i} X_i`$ and writing $`\Delta=\Delta_I`$, we obtain
 \frac{\langle [\Delta,B_I]\rangle}
 {\mathrm{i}}
 =\frac{1}{m}\sum_{i\in I_3}
-\langle g_iX_i\rangle\ge b.
+\langle g_i X_i\rangle\ge b.
 ```
 
 A norm bound using only the largest possible gap would lose the bound on the sum of the mean gaps. Instead clip $`\Delta`$ to the interval $`[-R,R]`$, obtaining $`F`$, where

@@ -139,14 +139,14 @@ Use
 
 ```math
 \begin{aligned}
- B&=\left\lceil\frac{\pi}{\sqrt{2\epsilon}}\right\rceil,\\
- W&=\left\lceil\pi\sqrt{\frac{L}{8\epsilon}}\right\rceil.
+ B&=\left\lceil\frac{\pi}{\sqrt{2\varepsilon}}\right\rceil,\\
+ W&=\left\lceil\pi\sqrt{\frac{L}{8\varepsilon}}\right\rceil.
 \end{aligned}
 ```
 
-The bound $`1-\cos x\le x^2/2`$ gives $`1-\alpha\le\epsilon`$ and $`L(1-\beta)\le\epsilon`$. Thus the bias is at least $`b=1-2\epsilon`$. At fixed error the sufficient number of levels is $`O_\epsilon(L^{3/2})`$. Taking $`L`$ to be a sufficiently small constant times $`D^{2/3}`$, rounded down, achieves $`\exp(\Omega_\epsilon(D^{2/3}))`$ uses. The [converse with arbitrary neutral memory](ceiling.md) matches this exponent.
+The bound $`1-\cos x\le x^2/2`$ gives $`1-\alpha\le\varepsilon`$ and $`L(1-\beta)\le\varepsilon`$. Thus the bias is at least $`b=1-2\varepsilon`$. At fixed error the sufficient number of levels is $`O_\varepsilon(L^{3/2})`$. Taking $`L`$ to be a sufficiently small constant times $`D^{2/3}`$, rounded down, achieves $`\exp(\Omega_\varepsilon(D^{2/3}))`$ uses. The [converse with arbitrary neutral memory](ceiling.md) matches this exponent.
 
-- **Retained quantum systems.** Besides the ladder there are at most $`L`$ neutral counters of $`\lceil\log_2 R\rceil`$ qubits each. This costs $`O_\epsilon(L\log(L+1))`$ neutral qubits. The unused states of a binary encoding can be left fixed by modular additions.
+- **Retained quantum systems.** Besides the ladder there are at most $`L`$ neutral counters of $`\lceil\log_2 R\rceil`$ qubits each. This costs $`O_\varepsilon(L\log(L+1))`$ neutral qubits. The unused states of a binary encoding can be left fixed by modular additions.
 - **Preparation and controls.** The aligned token is supplied once. Fewer than $`4n`$ neutral packets are prepared over the run, one per opened node. Each can be built from a basis state by at most $`2W`$ real two-level rotations within the neutral space, by reversing successive eliminations of its components. Each slot uses $`L`$ controlled modular increments, at most $`L`$ residue measurements and one charge-sector sign instrument.
 - **Classical storage.** The stack and temporary readings use $`O(L\log(n+W+2))`$ bits since each interval reading lies between $`-W`$ and $`n+W`$. The slot index specifies all openings and closures. Up to $`L`$ merges per slot require only integer additions, subtractions and residue reduction. Guesses are streamed out.
 - **Temporary charge.** A fresh supply with levels $`0,\ldots,2K`$ initialized at $`K`$ suffices each slot, in addition to the incoming signal and neutral scratch space. Preparing such eigenstates, discarding charge and implementing ideal sector operations are allowed costs outside the interarrival charge range. Laboratory time and gate synthesis precision remain unpriced.

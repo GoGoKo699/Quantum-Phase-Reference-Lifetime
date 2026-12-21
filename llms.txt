@@ -1,0 +1,17 @@
+# Quantum Phase Reference Lifetime
+
+> Independent fair phase signs, one aligned token, immediate guesses and a hard cap on the number of consecutive retained charges. The score is the unconditional error at each position, at fixed tolerance strictly between zero and one half.
+
+## Scientific questions
+
+- [Model and theorem](science/model.md) defines both memory classes, allowed operations, accuracy and the upper bound on joint success.
+- [Ladder](science/ladder.md) gives a population-preserving sign reader and proves its quartic order optimal for arbitrary classical feedback. Step 3 of the converse locates the role of one state per charge.
+- [Neutral counters](science/counters.md) gives the finite modular implementation, four-slot trace, exact bias and storage costs.
+- [General ceiling](science/ceiling.md) bounds every finite multiplicity using prefix maxima and orthogonal contrasts. The logarithm of lifetime scales as the two-thirds power of the number of charge levels.
+- [Attribution](references/RELATED_WORK.md) separates earlier sign, reservoir, laser and counting results from the lifetime theorem. See also the [bibliography](references/references.bib).
+
+## Reading and reproduction
+
+- [Bridge](learning/ANCHOR_BRIDGE.md) connects reference-frame theory to the first measurement.
+- [Milestones](learning/MILESTONES.md) links M01–M10 to the model, M11–M17 to the ladder, M18–M23 to counting and M24–M30 to the unrestricted bound and synthesis.
+- [Finite checks](verification/README.md) documents the standard-library [program](verification/check.py), expected results and limits.

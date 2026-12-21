@@ -26,7 +26,7 @@ Here $`q\in\{0,1\}`$ is the incoming number, and the dependence on time and hist
 
 Refinement is for accounting. A controller sees only its actual records. Keep copies of all classical outcomes in the analysis even if the controller forgets them. For continuous records the sums denote integrals. At each history one may use the trace measure of the positive Choi matrix measure as a common dominating measure, then take the columns of the positive square root in each charge block of its density. This gives the same formulas with outcome densities and finitely many extra Kraus indices. The number of slots in every calculation is finite.
 
-Let $`s_t`$ be the true sign, $`g_t`$ the announced sign and $`b_t=\mathbb E[s_tg_t]`$ the bias. The requirement is $`b_t\ge b=1-2\varepsilon`$. Weighting the signal state by its sign and averaging gives $`X/2`$, where $`X`$ exchanges the two number states. Only columns with the same total input charge interfere. Thus
+Let $`s_t`$ be the true sign, $`g_t`$ the announced sign and $`b_t=\mathbb E[s_t g_t]`$ the bias. The requirement is $`b_t\ge b=1-2\varepsilon`$. Weighting the signal state by its sign and averaging gives $`X/2`$, where $`X`$ exchanges the two number states. Only columns with the same total input charge interfere. Thus
 
 ```math
 \begin{aligned}
@@ -203,7 +203,7 @@ For a fixed past and current $`k`$, let $`P_0,P_1`$ be the lower path's future r
 
 **The role of a single state per charge.** At the same current label, the lower path with number one reaches exactly the charge of the upper path with number zero. Their visible histories agree. With one state at that charge their future record laws coincide. This is why the comparison between adjacent charges controls what the receiver can later learn about the number bit. A neutral quantum register could retain a different state in each case. If the number-one lower path has zero weight, define its unused future law to be the number-zero upper continuation when available.
 
-Let $`r=\int\sqrt{P_0P_1}`$ denote the conditional affinity, identifying laws with their densities. Put $`\eta=la/2`$, $`\xi=ua'/2`$ and $`\delta=lc/2`$. Then
+Let $`r=\int\sqrt{P_0 P_1}`$ denote the conditional affinity, identifying laws with their densities. Put $`\eta=la/2`$, $`\xi=ua'/2`$ and $`\delta=lc/2`$. Then
 
 ```math
 \begin{aligned}
@@ -215,7 +215,7 @@ Let $`r=\int\sqrt{P_0P_1}`$ denote the conditional affinity, identifying laws wi
 
 For the second inequality, subtract $`\eta(1-r)`$ from the right side. The remainder is $`(\sqrt{\xi}-r\sqrt{\eta})^2+\eta r(1-r)\ge0`$.
 
-For fixed past and label, the right side equals the integral of $`(\sqrt{\eta P_0}-\sqrt{\xi P_1})^2`$ over future records. This compares the two paths at number zero by the single-state argument above. Integrated over the past and label, it gives the contribution with $`q_t=0`$ in the full path squared distance. If $`\xi=0`$, it equals $`\eta`$ regardless of the choice of upper continuation. If either lower alternative is impossible, $`\gamma=0`$ and the bound is automatic. Thus all boundary and zero-probability cases give
+For fixed past and label, the right side equals the integral of $`(\sqrt{\eta P_0}-\sqrt{\xi P_1})^2`$ over future records. This compares the two paths at number zero by the single-state argument above. Integrated over the past and label, it gives the contribution with $`q_t=0`$ in the full path squared distance. If $`\xi=0`$, it equals $`\eta`$ regardless of the choice of upper continuation. When the lower number-one alternative has zero mass and the upper number-zero path exists, use that upper continuation as the dummy law for the former. If either lower alternative is impossible, $`\gamma=0`$ and the bound is automatic. Thus all boundary and zero-probability cases give
 
 ```math
 \int\gamma(1-r)\le2S .
