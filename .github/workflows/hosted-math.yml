@@ -27,7 +27,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     env:
-      CAPTURE_REVISION: '57cca2a9282f673dfcd4dbdc5b6b4cd608af5bec'
+      CAPTURE_REVISION: 'a08bdbd1ec3f8baf1785a28510ebfb4ce310d4ad'
       PROOF_PAGE: 'science/mistake-budget.md'
     steps:
       - name: Check out validation helper source
