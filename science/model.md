@@ -13,7 +13,7 @@ At slot $`t`$ the signal is a qubit of charges zero and one, in the state
 
 The $`s_t`$ are independent uniform signs. The same unknown $`\theta`$ rotates every signal and the initial memory by $`e^{i\theta Q}`$ with the appropriate number operator $`Q`$. The receiver may choose the initial state in the zero-phase description. One physical token with this alignment is supplied. There is no external phase readout, no replacement token and no correctness feedback.
 
-Before signal $`t+1`$ arrives the receiver announces $`g_t\in\{+1,-1\}`$. It must always answer. At every slot we require
+Before signal $`t+1`$ arrives the receiver announces $`g_t\in\{+1,-1\}`$. It must always answer. For the marginal lifetime theorem we require at every slot
 
 ```math
 \begin{aligned}
@@ -60,6 +60,19 @@ N_{\rm lad}&=\Theta_\varepsilon(D^4),\\
 Constants may depend on the fixed error tolerance. The second statement gives the order of the logarithm, without identifying a sharp constant in the exponent. At $`D=1`$ all memory states are phase invariant, so the first sign is already inaccessible. At error tolerance one half even random answers last forever.
 
 The [ladder argument](ladder.md) builds a population-preserving measurement and proves a matching bound for every adaptive ladder instrument. The [counter construction](counters.md) achieves the second law using at most $`O_\varepsilon(\log n\,\log\log(4n))`$ neutral qubits for $`n\ge2`$. The [prefix argument](ceiling.md) gives the matching bound even without a limit on neutral dimension. The minimum auxiliary memory for each intermediate lifetime remains open here.
+
+## Passing a run with at most k mistakes
+
+Keep the same signals, charge cap, mandatory answers and allowed operations. For the receiver with neutral memory, fix the number of arrivals $`n`$ and score a run by the total number of wrong signs $`H`$. Require $`\Pr(H\le k)\ge p`$ in place of the marginal guarantee. No receiver sees $`H`$ or learns whether it has exhausted its allowance.
+
+With any fixed $`0\lt p\lt1`$ and $`0\lt\delta\lt1/2`$, the [mistake budget theorem](mistake-budget.md) gives the minimum number of charge levels uniformly for $`0\le k\le\delta n`$,
+
+```math
+D_*=\Theta_{p,\delta}\!\left(
+\sqrt{\frac{n}{k+1}}\,[\log(k+2)]^{3/2}\right).
+```
+
+For a bounded number of mistakes, a constant chance of passing needs order $`\sqrt n`$ levels. Allowing a fixed positive fraction below one half reduces the order to $`(\log n)^{3/2}`$. Between these extremes the [receiver](mistake-budget.md#upper-bound-with-one-counter-leaf-per-block) changes how often it closes counters, while the [converse](mistake-budget.md#lower-bound-from-the-entire-error-record) tracks how many time scales still require accurate signs.
 
 ## A check on what the theorem means
 
