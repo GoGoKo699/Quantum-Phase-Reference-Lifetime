@@ -1,6 +1,6 @@
 # Quantum Phase Reference Lifetime
 
-> Independent fair phase signs, one aligned token, immediate guesses and a hard cap on the number of consecutive retained charges. The score is the unconditional error at each position, at fixed tolerance strictly between zero and one half.
+> Independent fair phase signs, one aligned token, immediate guesses and a hard cap on the number of consecutive retained charges. Two scores are studied separately. One bounds error at each position. The other requires a fixed probability of finishing the stream with at most a specified number of mistakes.
 
 ## Scientific questions
 
@@ -8,10 +8,11 @@
 - [Ladder](science/ladder.md) gives a population-preserving sign reader and proves its quartic order optimal for arbitrary classical feedback. Step 3 of the converse locates the role of one state per charge.
 - [Neutral counters](science/counters.md) gives the finite modular implementation, four-slot trace, exact bias and storage costs.
 - [General ceiling](science/ceiling.md) bounds every finite multiplicity using prefix maxima and orthogonal contrasts. The logarithm of lifetime scales as the two-thirds power of the number of charge levels.
+- [Mistake budget](science/mistake-budget.md) determines the charge requirement with neutral storage for every mistake allowance up to a fixed fraction below one half. It gives a receiver with one counter leaf per block and a lower bound using a polynomial filter.
 - [Attribution](references/RELATED_WORK.md) separates earlier sign, reservoir, laser and counting results from the lifetime theorem. See also the [bibliography](references/references.bib).
 
 ## Reading and reproduction
 
 - [Bridge](learning/ANCHOR_BRIDGE.md) connects reference-frame theory to the first measurement.
-- [Milestones](learning/MILESTONES.md) links M01–M10 to the model, M11–M17 to the ladder, M18–M23 to counting and M24–M30 to the unrestricted bound and synthesis.
-- [Finite checks](verification/README.md) documents the standard-library [program](verification/check.py), expected results and limits.
+- [Milestones](learning/MILESTONES.md) links M01–M10 to the model, M11–M17 to the ladder, M18–M23 to counting and M24–M27 to the unrestricted bound and M28–M30 to the mistake budget.
+- [Finite checks](verification/README.md) documents the [lifetime program](verification/check.py), [mistake budget program](verification/check_mistake_budget.py), expected results and limits.

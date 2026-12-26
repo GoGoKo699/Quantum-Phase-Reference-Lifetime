@@ -1,6 +1,6 @@
 # Thirty questions about phase reference lifetime
 
-The first ten milestones build the measurement model from a single sign. The next twenty follow two receiver designs and the different arguments needed to bound them. Each group links to its source, and each question names the earlier steps it uses. The [reading bridge](ANCHOR_BRIDGE.md) gives the section numbers in the review by Bartlett, Rudolph and Spekkens.
+The first ten milestones build the measurement model from a single sign. The next twenty follow two receiver designs, their lifetime bounds and a separate guarantee for the total number of mistakes. Each group links to its source, and each question names the earlier steps it uses. The [reading bridge](ANCHOR_BRIDGE.md) gives the section numbers in the review by Bartlett, Rudolph and Spekkens.
 
 ## Background and preliminaries
 
@@ -40,7 +40,7 @@ Use M05 to relate the mean product of true and reported signs to the success pro
 Combine M03 and M08. A sign measurement fixes today's outcome probabilities. Its state update determines which adjacent coherences remain available tomorrow.
 
 **M10 · What is being optimized?**
-Bring M05–M09 together. Compare receivers at the same number of charge levels and the same fixed error tolerance at every slot. Allow classical feedback in both cases and change only the quantum multiplicity allowed between arrivals.
+Bring M05–M09 together. Compare receivers at the same number of charge levels and the same fixed error tolerance at every slot. Allow classical feedback in both cases and change only the quantum multiplicity allowed between arrivals. Explain how a run can meet a total mistake target even when one position has large error.
 
 ## Narrative and innovation
 
@@ -101,17 +101,21 @@ From M05 and M08, pair each signal with an outside qubit. Measuring that qubit i
 **M25 · What remains bounded for every receiver?**
 Use M06, M07 and M24 to subtract all net transfers from the input numbers through each slot. Every resulting prefix displacement must fit the charge range, regardless of the dimension at each charge.
 
-**M26 · Why compare maxima on different intervals?**
-From M25, split an interval into four children and compare the second and fourth maxima. Bound their difference by the total shortfall from the parent maximum. Summing depth averages cancels the intermediate maxima.
+**M26 · How does sign accuracy force the maxima to separate?**
+From M24 and M25, split an interval into four children and compare the second and fourth maxima. Their difference is bounded by the total shortfall from the parent maximum. Contrast flips in the first and third children. Only the latter move one of the two maxima alone. Show how the commutator reads out a sign bias, and why clipping controls the cost of rare large differences.
 
-**M27 · How does a sign guess constrain a maximum?**
-Using M24 and M26, contrast flips in the first and third children. Only the latter move one of the compared maxima alone. The commutator with the signed Pauli observable then reads out a mean sign bias.
+**M27 · Which resource changes the lifetime?**
+Combine M17, M23 and M26. Orthogonal contrasts across the tree let Bessel's inequality bound their total squared size. Explain why each scale costs a square root of the depth on average. Recover both [lifetime laws](../science/model.md) and use M16 to identify where the proof for a single ladder stops applying.
 
-**M28 · Why clip the difference?**
-Connect M26 and M27. A unit flip changes the discarded tail only near or beyond the clipping threshold. Bound its effect to relate sign accuracy to the mean absolute difference, which is the quantity that telescopes.
+### How many answers must be right together?
 
-**M29 · Why does the same exponent reappear?**
-Combine M26–M28. The contrasts sum to zero inside each interval and are orthogonal across the tree. Bessel's inequality bounds their total squared size. Explain why sustaining bias costs a square root of the depth on average at each scale.
+Read [the mistake budget theorem](../science/mistake-budget.md) and [the eight-slot example](../verification/README.md#eight-slots-and-one-allowed-mistake). Review §IV.A.1 supplies the number and phase alternatives used in the proof.
 
-**M30 · Which physical resource changed the answer?**
-Reconcile M10, M17, M23 and M29 with the [lifetime theorem](../science/model.md). A single ladder supports a quartic number of uses. With neutral quantum storage the logarithm of the lifetime grows as the number of levels to the two-thirds power. Explain where the first proof uses multiplicity one and why the probability of a [fully correct word](../science/model.md#a-check-on-what-the-theorem-means) tends to zero on both lifetime scales. Neither receiver has to return the reference.
+**M28 · How can a proof select accurate runs without losing the charge bound?**
+Use M08, M24 and M25 to compare a sharp success projection with the polynomial filter. A term of degree $`r`$ in the mistake count can flip at most $`r`$ idlers. Derive the change in every prefix displacement and explain why the receiver never performs this selection.
+
+**M29 · How many levels of the tree matter?**
+Apply M26–M28 to a run allowing $`k`$ mistakes. Write a transverse flip as the sum of terms that create and remove an error. Bound the squared norms of the removal terms by the filtered mean error. Account for the extra cost per contrast and explain why stopping after about $`\log_4(k+1)`$ levels gives the required lower bound.
+
+**M30 · Can a receiver attain that charge cost while answering immediately?**
+Use M19–M22 and M29. Treat each of $`k+1`$ blocks as a leaf, center the charge during an unfinished block and allow room for fluctuations. Explain why comparing the full coherent states is enough to control the change in pass probability. Evaluate the charge requirement for two mistakes, the square root of the stream length and a fixed 10% allowance.

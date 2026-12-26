@@ -37,4 +37,12 @@ The review supplies the symmetry and the question about reuse. The steps below a
 
 The [four-slot calculation](../verification/README.md) gives success probability 0.625 at each position and about 0.212 for the complete word. Independent errors would give about 0.153 for the word. This is why the [thirty milestones](MILESTONES.md) treat the scoring rule as part of the physics.
 
+## From one wrong sign to a failed run
+
+Imagine two receivers that each miss a tenth of the signs on average. One makes exactly one error in ten on every run. The other is always right on nine runs in ten and always wrong on the rest. A rule allowing 10% mistakes gives the first receiver a perfect pass rate and the second a 90% pass rate. This is a comparison of scoring rules. The physical receiver still has to obey the symmetry and the charge cap.
+
+To derive the [charge requirement for a mistake budget](../science/mistake-budget.md), return to the two alternatives in §IV.A.1. In the proof, an outside qubit keeps a coherent copy of the incoming number. Reading that outside qubit in the sign basis reveals which sign was sent. Reading its number instead lets us track the charge of a possible path. The receiver has access to neither reading.
+
+A sharp test for a successful run in the sign basis can mix paths that differ in many input numbers. A polynomial of degree three in the mistake count changes at most three input numbers in any term. Each prefix charge can then move by at most three units. This observation turns a pass probability into a bound that can still use the symmetry argument from §II.B. The [eight-slot check](../verification/README.md#eight-slots-and-one-allowed-mistake) lets you compare the direct charge paths with a calculation using shared angles.
+
 For the earlier analyses, the role of counting trees and the precise distinction from whole-word readout, see [related work](../references/RELATED_WORK.md).
