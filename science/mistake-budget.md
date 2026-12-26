@@ -62,13 +62,14 @@ Let $`N=4^{\lfloor\log_4 n\rfloor}`$ and $`J=\lfloor\log_4 K\rfloor`$. Use only 
 Write $`U(v)=\sum_i v_i g_i Y_i`$. In the eigenbasis of $`g_i X_i`$, let $`a_i`$ take the error eigenstate to the correct eigenstate and kill the correct one. Choose phases so $`g_i Y_i=\mathrm{i}(a_i-a_i^\dagger)`$. The maps are controlled by the recorded $`g_i`$. Different sites commute and $`a_i^\dagger a_i=h_i`$. For real unit $`v`$ put $`a(v)=\sum_i v_i a_i`$. Then
 
 ```math
-\begin{aligned}
-[a(v),a(v)^\dagger]&=\sum_i v_i^2(1-2h_i)\le 1,\\
-\|U(v)\Phi\|^2&\le 4\|a(v)\Phi\|^2+2.
-\end{aligned}
+\left[a(v),a(v)^\dagger\right]=\sum_i v_i^2(1-2h_i)\le 1,
 ```
 
-For the second line use $`\|(a-a^\dagger)\Phi\|^2\le2\|a\Phi\|^2+2\|a^\dagger\Phi\|^2`$ with $`a=a(v)`$. Bessel's inequality applied to $`a_i|\Phi\rangle`$ bounds the sum of the annihilation terms by $`\langle H\rangle_\Phi`$. The additive two per row matters. Stopping after $`J`$ levels keeps the row count $`(4^J-1)/3`$ below $`K`$. Hence
+```math
+\|U(v)\Phi\|^2\le 4\|a(v)\Phi\|^2+2.
+```
+
+For the second inequality use $`\|(a-a^\dagger)\Phi\|^2\le2\|a\Phi\|^2+2\|a^\dagger\Phi\|^2`$ with $`a=a(v)`$. Bessel's inequality applied to $`a_i|\Phi\rangle`$ bounds the sum of the annihilation terms by $`\langle H\rangle_\Phi`$. The additive two per row matters. Stopping after $`J`$ levels keeps the row count $`(4^J-1)/3`$ below $`K`$. Hence
 
 ```math
 \sum_I\|U(v_I)\Phi\|^2\le (4C_p+2)K.
