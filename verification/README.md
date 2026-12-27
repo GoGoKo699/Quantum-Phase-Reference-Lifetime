@@ -1,13 +1,14 @@
 # Reproduce the finite examples
 
-From the repository root, run [check.py](check.py) and [check_mistake_budget.py](check_mistake_budget.py) with Python 3.9 or newer. Both scripts use only the standard library and need no downloads or input files. Keep assertions enabled.
+From the repository root, run [check.py](check.py), [check_mistake_budget.py](check_mistake_budget.py) and [check_ladder_errors.py](check_ladder_errors.py) with Python 3.9 or newer. All three scripts use only the standard library and need no downloads or input files. Keep assertions enabled.
 
 ```sh
 python3 verification/check.py
 python3 verification/check_mistake_budget.py
+python3 verification/check_ladder_errors.py
 ```
 
-The two scripts should print these lines, with probabilities and biases rounded to eight decimal places.
+The first two scripts should print these lines, with probabilities and biases rounded to eight decimal places.
 
 ```text
 Ladder: D=32, slot=1048, success=0.95079375
@@ -44,3 +45,17 @@ The mean count is $`4-\sqrt2`$. The probability of an error-free record is about
 The same script tests the filter inequalities for lengths 8, 16, 32, 64 and 256 at every integer allowance up to one third of the length. On 16 idlers, a Walsh transform checks that filters with $`m=2,3,4`$ have no terms flipping more than $`m-1`$ numbers. As a negative control the sharp projector onto at most one mistake has normalized Walsh coefficient $`-15/256`$ on the term flipping all sixteen. A fixed-seed complex state on these idlers tests the creation and removal commutator, Bessel bound and total transverse norm for two levels of the tree.
 
 These are finite checks. The original script uses an absolute tolerance of 2e-10. The mistake budget script checks equalities with absolute and relative tolerances of 1e-10. The asymptotic claims and coverage of all adaptive strategies rely on the [lifetime proof](../science/ceiling.md) and the [mistake budget proof](../science/mistake-budget.md).
+
+## One ladder and a block of signs
+
+[The third script](check_ladder_errors.py) tests the [block proof](../science/ladder-errors.md) with eight charge levels. Direct propagation for four positive signs and an independent calculation using the measurement on number strings agree on the probability of no errors. Diagonal sign flips give the same probability for every word.
+
+```text
+Four slots: clean=0.84045504, mean errors=0.18848439, bound=0.26544078
+0000 and 1010: bias=0.70501195, whole parity=0.00000000
+PASS: 36 matchings, 26928 transitions, 8430 negative discards
+```
+
+Why multiply just two guesses? Only positions one and three differ between the two number strings. Their product reads the relative sign with bias $`16\,\mathrm{Re}\,\rho_{xy}`$, which agrees with a direct superposition test. Including the other guesses reduces the bias to zero. The probability of two or more mistakes is about 0.02538, below half the mean count, about 0.09424.
+
+For blocks of two to four signs, the program checks that each color gives disjoint pairs with the same charge gap. It checks the group projection, recovered input weights and bias, then verifies the quotient charge update for ladders up to sixteen levels and gaps through nine. Numerical equalities use absolute tolerance $`10^{-10}`$. These small examples test the reduction. The asymptotic result uses the lifetime theorem for all adaptive receivers.
