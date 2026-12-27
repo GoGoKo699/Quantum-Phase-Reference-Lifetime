@@ -63,9 +63,17 @@ The [ladder argument](ladder.md) builds a population-preserving measurement and 
 
 ## Passing a run with at most k mistakes
 
-Keep the same signals, charge cap, mandatory answers and allowed operations. For the receiver with neutral memory, fix the number of arrivals $`n`$ and score a run by the total number of wrong signs $`H`$. Require $`\Pr(H\le k)\ge p`$ in place of the marginal guarantee. No receiver sees $`H`$ or learns whether it has exhausted its allowance.
+Keep the same signals, charge cap, mandatory answers and allowed operations. For either receiver, fix the number of arrivals $`n`$ and score a run by the total number of wrong signs $`H`$. Require $`\Pr(H\le k)\ge p`$ in place of the marginal guarantee. No receiver sees $`H`$ or learns whether it has exhausted its allowance.
 
-With any fixed $`0\lt p\lt1`$ and $`0\lt\delta\lt1/2`$, the [mistake budget theorem](mistake-budget.md) gives the minimum number of charge levels uniformly for $`0\le k\le\delta n`$,
+With any fixed $`0\lt p\lt1`$ and $`0\lt\delta\lt1/2`$, the [single-ladder theorem](ladder-errors.md) gives the minimum number of levels with one quantum state per charge,
+
+```math
+D_{\rm lad}=\Theta_{p,\delta}\!\left(\frac{\sqrt n}{(k+1)^{1/4}}\right).
+```
+
+The stationary receiver suffices. For the lower bound, clean blocks yield sign tests on a ladder with wider rung spacing. At a fixed positive allowance fraction below one half the minimum is of order $`n^{1/4}`$.
+
+The [neutral memory theorem](mistake-budget.md) gives the second cost below. Both formulas hold uniformly for $`0\le k\le\delta n`$,
 
 ```math
 D_*=\Theta_{p,\delta}\!\left(

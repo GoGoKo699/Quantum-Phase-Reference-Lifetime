@@ -67,7 +67,7 @@ Combine M11 and M14. When record overlap stays high, good sign accuracy forces a
 Use M07 and M15. With a fixed record, the lower path receiving one unit and the upper path receiving zero reach the same charge. One state per charge forces identical continuations there. Identify exactly why this inference can fail with a neutral quantum register.
 
 **M17 · Why is the quartic order optimal?**
-Combine M13–M16. Over a block of length proportional to the squared ladder size, incoming fluctuations force the discarded charge to correlate with the residuals. Translate the resulting minimum coherence loss per block into a bound on the total number of blocks.
+Combine M13–M16. Over a block of length proportional to the squared ladder size, incoming fluctuations force the discarded charge to correlate with the residuals. Translate the resulting minimum coherence loss per block into a bound on the total number of blocks. Use the same bound after simulating skipped arrivals with maximally mixed qubits.
 
 ### Remembering incomplete counts
 
@@ -109,13 +109,13 @@ Combine M17, M23 and M26. Orthogonal contrasts across the tree let Bessel's ineq
 
 ### How many answers must be right together?
 
-Read [the mistake budget theorem](../science/mistake-budget.md) and [the eight-slot example](../verification/README.md#eight-slots-and-one-allowed-mistake). Review §IV.A.1 supplies the number and phase alternatives used in the proof.
+Read [the ladder bound](../science/ladder-errors.md), [the neutral memory bound](../science/mistake-budget.md) and [the eight-slot example](../verification/README.md#eight-slots-and-one-allowed-mistake). Review §IV.A.1 supplies the number and phase alternatives used in the proof.
 
 **M28 · How can a proof select accurate runs without losing the charge bound?**
-Use M08, M24 and M25 to compare a sharp success projection with the polynomial filter. A term of degree $`r`$ in the mistake count can flip at most $`r`$ idlers. Derive the change in every prefix displacement and explain why the receiver never performs this selection.
+Use M08, M24 and M25 to compare a sharp success projection with the polynomial filter. A term of degree $`r`$ in the mistake count can flip at most $`r`$ idlers. Derive the change in every prefix displacement and explain why the receiver never performs this selection. For a single ladder, show instead that a passing run has many clean blocks. Distinguish selecting block positions by their unconditional probabilities from conditioning the receiver on a correct answer.
 
 **M29 · How many levels of the tree matter?**
-Apply M26–M28 to a run allowing $`k`$ mistakes. Write a transverse flip as the sum of terms that create and remove an error. Bound the squared norms of the removal terms by the filtered mean error. Account for the extra cost per contrast and explain why stopping after about $`\log_4(k+1)`$ levels gives the required lower bound.
+Apply M26–M28 to a run allowing $`k`$ mistakes. Write a transverse flip as the sum of terms that create and remove an error. Bound the squared norms of the removal terms by the filtered mean error. Account for the extra cost per contrast and explain why stopping after about $`\log_4(k+1)`$ levels gives the required lower bound. Compare M17 with the [matching argument](../science/ladder-errors.md#finding-a-common-charge-difference). Color the pairs in a group of six strings at offsets one and two. For one color, check that adding singleton inputs restores the maximally mixed state. Use M17 on the rescaled ladder.
 
 **M30 · Can a receiver attain that charge cost while answering immediately?**
-Use M19–M22 and M29. Treat each of $`k+1`$ blocks as a leaf, center the charge during an unfinished block and allow room for fluctuations. Explain why comparing the full coherent states is enough to control the change in pass probability. Evaluate the charge requirement for two mistakes, the square root of the stream length and a fixed 10% allowance.
+Use M19–M22 and M29. Treat each of $`k+1`$ blocks as a leaf, center the charge during an unfinished block and allow room for fluctuations. Explain why comparing the full coherent states is enough to control the change in pass probability. For the ladder, sum the marginal error bounds and apply Markov's inequality. Identify why the reverse implication from reliable runs to a small expected error count can fail. Evaluate both charge requirements for two mistakes, the square root of the stream length and a fixed 10% allowance.

@@ -40,4 +40,6 @@ The [streaming reliability exponent](https://github.com/GoGoKo699/Streaming-Phas
 
 There is a difference in both the hypothesis and the output. In private counting one releases estimates subject to probability comparisons on neighbouring streams. Here the input numbers are alternatives in a superposition. The required sign bias is an averaged interference term and gives no such worst-case privacy promise. The receiver uses coherent, bounded packets and reads only completed counters. The converse proves a bound directly on idler observables and charge displacements, without assuming an additive noise process or a privacy guarantee.
 
+**A fixed confidence on one ladder.** The [block argument](../science/ladder-errors.md) uses the single-ladder lifetime bound with a different charge unit. The main step extracts a common charge difference from many reliable blocks while preserving the unconditioned input law for the controller. It allows correlated mistakes and uses neither a stationarity assumption on competing receivers nor a bound on their mean number of mistakes. The charge-sector reduction uses the symmetry principles in the [reading guide](../learning/ANCHOR_BRIDGE.md).
+
 [Bibliographic records](references.bib) · [Main result](../README.md)

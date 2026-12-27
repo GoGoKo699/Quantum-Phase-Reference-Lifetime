@@ -45,4 +45,10 @@ To derive the [charge requirement for a mistake budget](../science/mistake-budge
 
 A sharp test for a successful run in the sign basis can mix paths that differ in many input numbers. A polynomial of degree three in the mistake count changes at most three input numbers in any term. Each prefix charge can then move by at most three units. This observation turns a pass probability into a bound that can still use the symmetry argument from §II.B. The [eight-slot check](../verification/README.md#eight-slots-and-one-allowed-mistake) lets you compare the direct charge paths with a calculation using shared angles.
 
+## What if two rungs are one step apart in the new units?
+
+Take the alternatives $`0000`$ and $`1010`$ in a block of four arrivals. Counting excitations gives zero or two. To read the relative sign, multiply guesses one and three. In the [four-sign check](../verification/README.md#one-ladder-and-a-block-of-signs), compare this with multiplying all four guesses.
+
+Average an eight-level ladder over rotations by zero and half a turn as in the symmetry average of §II.B. The signal above is unchanged. Every coherence between even and odd rungs disappears. Label the two classes and renumber the rungs within each class from zero through three. Discarding one unit sends an even rung to an odd one and vice versa. Check what happens to rung four for both signal alternatives. Why does a second quantum state at each charge survive this reduction? The [block proof](../science/ladder-errors.md) explains how to find many pairs with a common gap.
+
 For the earlier analyses, the role of counting trees and the precise distinction from whole-word readout, see [related work](../references/RELATED_WORK.md).
